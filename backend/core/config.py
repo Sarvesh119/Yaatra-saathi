@@ -44,10 +44,13 @@ class Settings(BaseSettings):
   OPENAI_API_KEY: Optional[str] = None
   GROQ_API_KEY: Optional[str] = None
 
-  RESEND_API_KEY: Optional[str] = None
-  RESEND_FROM_EMAIL: str = "onboarding@resend.dev"
-
   REFRESH_TOKEN_EXPIRE_DAYS: int = 30
+
+  EMAILJS_SERVICE_ID: Optional[str] = None
+  EMAILJS_TEMPLATE_ID_OTP: Optional[str] = None
+  EMAILJS_TEMPLATE_ID_WELCOME: Optional[str] = None
+  EMAILJS_PUBLIC_KEY: Optional[str] = None
+  EMAILJS_PRIVATE_KEY: Optional[str] = None
 
   CHROMA_DB_PATH: str = "./chroma_db"
   CHROMA_COLLECTION: str = "yatra_knowledge"
